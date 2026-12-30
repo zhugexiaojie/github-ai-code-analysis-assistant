@@ -1,0 +1,6 @@
+# Editor and local scratch files
+.vscode/
+*.log
+*.bak
+.DS_Store
+Thumbs.db
